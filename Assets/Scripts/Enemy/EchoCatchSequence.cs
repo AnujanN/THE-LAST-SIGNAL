@@ -63,13 +63,8 @@ namespace LastSignal.Enemy
             transform.rotation = Quaternion.LookRotation(-dir);
 
             Started?.Invoke(duration);
-            AudioManager.Instance?.PlayUI(PlaceholderClips.EchoChoke, 1f);
-            AudioManager.Instance?.PlayUI(PlaceholderClips.StaticBurst, 0.8f);
-            if (voice != null && PlaceholderClips.EchoVoice != null)
-            {
-                voice.pitch = 0.7f;
-                voice.PlayOneShot(PlaceholderClips.EchoVoice, 1f);
-            }
+            // The catch has its own sound (it carries on over the game-over screen; a retry cuts it off).
+            AudioManager.Instance?.PlayUI(PlaceholderClips.EchoCatch, 1f);
             CameraMotion.Shake(0.05f, duration);
 
             float startYaw = look != null ? look.Yaw : 0f, startPitch = look != null ? look.Pitch : 0f;

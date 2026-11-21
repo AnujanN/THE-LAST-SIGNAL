@@ -621,7 +621,7 @@ namespace LastSignal.Enemy
                 sequence.Play(() => GameFlowManager.Instance?.PlayerCaught());
                 return;
             }
-            AudioManager.Instance?.PlayUI(PlaceholderClips.EchoChoke, 1f);
+            AudioManager.Instance?.PlayUI(PlaceholderClips.EchoCatch, 1f);
             GameFlowManager.Instance?.PlayerCaught();
         }
 

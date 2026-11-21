@@ -61,6 +61,10 @@ namespace LastSignal.Audio
         public static AudioClip EchoWhisper => Real("whisper") ?? EchoVoice ?? Scream;
         /// <summary>The Echo's hands on you: a strangled, choking gasp.</summary>
         public static AudioClip EchoChoke => Real("choke") ?? Scream;
+        /// <summary>The sting when The Echo catches Alex.</summary>
+        public static AudioClip EchoCatch => Real("echocatch") ?? EchoChoke;
+        /// <summary>The main menu's music.</summary>
+        public static AudioClip MenuMusic => Real("menu");
         /// <summary>Distant thunder (now and then, outside).</summary>
         public static AudioClip Thunder => Real("thunder");
         /// <summary>Cassette deck: the PLAY key going down / the tape running (loop) / the key popping up.</summary>

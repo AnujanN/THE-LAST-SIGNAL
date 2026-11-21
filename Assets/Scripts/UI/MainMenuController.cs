@@ -20,7 +20,7 @@ namespace LastSignal.UI
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             if (continueButton != null) continueButton.interactable = SaveManager.HasSave;
-            AudioManager.Instance?.SetAmbience(Ambience.RainAndWind, 0.45f);
+            AudioManager.Instance?.SetAmbience(Ambience.MenuMusic, 0.7f);
             ShowMain();
         }
 

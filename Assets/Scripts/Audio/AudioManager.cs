@@ -10,7 +10,9 @@ namespace LastSignal.Audio
         IndoorHum,
         BasementDrips,
         TowerInterference,
-        Dawn
+        Dawn,
+        /// <summary>The main menu's music track.</summary>
+        MenuMusic
     }
 
     /// <summary>
@@ -109,6 +111,7 @@ namespace LastSignal.Audio
             outdoors = 1f;
             if (type == currentAmbience) return;
             currentAmbience = type;
+            if (type == Ambience.None) return; // fade out what is playing (e.g. the menu music) rather than cut it
             AudioClip clip = ClipFor(type);
             if (clip == null) { ambience.Stop(); return; }
             ambience.clip = clip;
@@ -139,6 +142,7 @@ namespace LastSignal.Audio
                 case Ambience.TowerInterference: return PlaceholderClips.Wind ?? PlaceholderClips.Interference;
                 // Prefer a dawn recording; otherwise soft recorded wind rather than generated chirps.
                 case Ambience.Dawn: return SoundBank.Has("dawn") ? PlaceholderClips.Dawn : PlaceholderClips.Wind ?? PlaceholderClips.Dawn;
+                case Ambience.MenuMusic: return PlaceholderClips.MenuMusic ?? PlaceholderClips.Rain;
                 default: return null;
             }
         }

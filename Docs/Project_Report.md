@@ -309,7 +309,7 @@ easy to reach by walking and aiming. That needs a human play-through.
 | Handwriting font for notes: Caveat | Google Fonts, The Caveat Project Authors — **SIL Open Font License 1.1** (`Assets/Art/Fonts/Caveat/OFL.txt`) |
 | Aged paper, stains, drips, mould, cracks, cobwebs, soot, scratches, static | Generated in code by editor scripts (`PaperArt`, `Dressing`) |
 | Impacts, switches, latches, pickups, sparks, generator, elevator, glitches | Kenney (kenney.nl) — **CC0** |
-| Footsteps (concrete and water), creaking doors and boards, breathing, gasp, paper, mouse, rat, fluorescent tubes, birds at dawn, rain, distant thunder, cassette deck, The Echo's whispers and choking gasp | Joseph Sardin, **BigSoundBank.com** — **CC0** (originals in `Assets/Audio/Source/BigSoundBank/`, by sound id; not in the build) |
+| Footsteps (concrete and water), creaking doors and boards, breathing, gasp, paper, mouse, rat, fluorescent tubes, birds at dawn, rain, distant thunder, cassette deck, The Echo's whispers, choking gasp (now only its shutdown scream) | Joseph Sardin, **BigSoundBank.com** — **CC0** (originals in `Assets/Audio/Source/BigSoundBank/`, by sound id; not in the build) |
 | Basement ambience | "Loopable Dungeon Ambience", OpenGameArt.org — **CC0** |
 | The Echo ghostly voice, wind | Joseph Sardin (BigSoundBank / LaSonotheque) via Wikimedia Commons — **CC0** |
 | Heartbeat | "Heartbeat.ogg" by HerbertBoland, Wikimedia Commons — **CC BY 3.0** (credited in game) |
@@ -318,6 +318,7 @@ easy to reach by walking and aiming. That needs a human play-through.
 | Intro and Level 1 arrival: asphalt_02, beige_wall_001, brown_planks_05, dirty_carpet, concrete_wall_004 | **Poly Haven** — **CC0** (`Assets/Art/Textures/PolyHaven/CREDITS.txt`) |
 | Level 1 storm: heavy rain and thunder (0740), thunderclaps (3181, 3184); title beacon: Eurosignal transmitter (3571) | Joseph Sardin, **BigSoundBank.com** — **CC0** (originals in `Assets/Audio/Source/BigSoundBank/`) |
 | Intro: rain on a car roof, car door, radio tuning sweeps and crackle, car interior at 80 km/h (3098), wipers (3112), engine idling and switching off (0557), quartz wall clock (1069) | Joseph Sardin, **BigSoundBank.com** — **CC0** (originals in `Assets/Audio/Source/BigSoundBank/`) |
+| Main menu music (`menu.wav`), the radio static heard in the intro and in Level 5's transmitter puzzle (`interference.wav`), the sound when The Echo catches Alex (`echocatch.mp3`) | Provided by the project owner (`Assets/Audio/Resources/Sounds/`); source and licence to be recorded by the owner |
 | Intro music: Music_Suspenseful (title), Music_Ethereal (the family theme, also the ending's) | Unity "Get Started" template content (Unity Companion License), from `Assets/SourceFiles/SoundFX` |
 | The family photo, Alex's flat, the car and the forest road | Made in code and rendered in the editor (`PhotoArt`, `IntroBuilder`), from the models and textures above |
 | Ending ground and headstone: aerial_grass_rock, rock_boulder_dry | **Poly Haven** — **CC0** (`Assets/Art/Textures/PolyHaven/CREDITS.txt`) |
